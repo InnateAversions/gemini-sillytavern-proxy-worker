@@ -129,7 +129,6 @@ export default {
 
               const isGemini4 =
                 modelId.includes("gemini-4") ||
-                modelId.includes("argon") ||
                 modelId.includes("carbon") ||
                 modelId.includes("hydrogen") ||
                 modelId.includes("neon");
@@ -203,7 +202,7 @@ export default {
                 delete payload.extra_body;
               }
 
-              // C. Normalize reasoning_effort for Gemini 4 (Argon/Carbon/Hydrogen/Neon) & Gemini 2.5/3+
+              // C. Normalize reasoning_effort for Gemini 4 (Carbon/Hydrogen/Neon) & Gemini 2.5/3+
               const hasExplicitThinkingConfig =
                 payload.extra_body?.google?.thinking_config?.thinking_level !==
                   undefined ||
